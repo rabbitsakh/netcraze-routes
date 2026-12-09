@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "version": "20261207-5e675a99",
-  "generatedAt": "2026-12-07T12:48:11.621864+00:00",
-  "sha256": "5e675a993abf0afec1d04f95b74ac33962e19be4f15a4a62c8fe87073ac1d605",
-  "count": 4214,
+  "version": "20261209-827f7b84",
+  "generatedAt": "2026-12-09T02:40:06.8881663+00:00",
+  "sha256": "827f7b84a531ab7b53738e92192f4f0a1294e95c30e8eec06d4d57ac99170696",
+  "count": 4215,
   "minPrefix": 21,
   "zoneUrl": "https://www.ipdeny.com/ipblocks/data/countries/ru.zone",
   "stats": {
     "zoneRaw": 11482,
     "zoneKept": 3664,
-    "extras": 554,
+    "extras": 555,
     "gcore": 221,
     "forceVpn": 3,
     "forceTouched": 3
@@ -1243,6 +1243,7 @@
     "81.161.32.0/20",
     "81.161.96.0/20",
     "81.161.98.0/24",
+    "81.161.116.0/22",
     "81.161.120.0/21",
     "81.161.208.0/20",
     "81.162.0.0/20",
